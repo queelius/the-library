@@ -1,5 +1,7 @@
 # The Library: The Indifference of Enumeration
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20747069.svg)](https://doi.org/10.5281/zenodo.20747069)
+
 Volume III of the "Indifference of" suite, after *Worldlines: The Indifference of Geometry* and *Multitudes: The Indifference of Measure*.
 
 A nonfiction book that takes the reader from optimal learning to the indifference of enumeration: from the everyday act of induction to the realization that physical reality is one trajectory through the space of all computable structures, weighted by a measure that singles out no one. It asks the question the previous volume left open: why the Born measure? Indeed, why any particular system or law at all?

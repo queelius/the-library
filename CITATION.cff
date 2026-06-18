@@ -2,6 +2,7 @@ cff-version: 1.2.0
 title: "The Library: The Indifference of Enumeration"
 message: "If you reference this book in academic or critical work, please cite it using these metadata."
 type: software
+doi: "10.5281/zenodo.20747069"
 authors:
   - given-names: Alexander
     family-names: Towell

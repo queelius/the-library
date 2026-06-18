@@ -41,8 +41,8 @@ history, not outstanding work.
 **Current title:** *The Library: The Indifference of Enumeration* (locked 2026-06-17).
 Title history: *Multitudes: The Indifference of Measure* (original) → *The Indexing Problem:
 The Indifference of Computation* (intermediate) → *The Library: The Indifference of
-Enumeration* (final). The directory is still `the-indexing-problem/` for now (a move to
-`../the-library` is planned after the GitHub release); the main file was **renamed to
+Enumeration* (final). The directory was **moved to `literature/the-library/`** on 2026-06-18
+(out of `drafts/`, alongside the published siblings); the main file was **renamed to
 `the-library.tex` on 2026-06-18** to align source with title.
 The thesis word is **enumeration**; "the indifference of measure" now belongs to the
 sibling `multitudes/` and must not be re-asserted as this book's central claim.
@@ -51,7 +51,7 @@ sibling `multitudes/` and must not be re-asserted as this book's central claim.
 - **Title:** *The Library: The Indifference of Enumeration* (2026-06-17). Main title *The Library* (the Borges image), suite subtitle *The Indifference of Enumeration* ("enumeration" chosen over "computation" as the thesis word: sharper, dodges the AI-book misread, embodies the generation-is-trivial inversion). Set in `the-library.tex` (`\title`, `hypersetup`) and `README.md`.
 - **Title history:** drafted as *Multitudes* → renamed *The Indexing Problem: The Indifference of Computation* (2026-06-16) → retitled *The Library: The Indifference of Enumeration* (2026-06-17). "Computation" survives only as the genre term ("computational eternalism") and in technical terms ("computable structures/multiverse"), not as the thesis word.
 - **Main source file:** **`the-library.tex`** (renamed from `indexing-problem.tex` on 2026-06-18); `Makefile` uses `MAIN = the-library`. Builds produce `the-library.pdf` and `the-library.epub` directly (the earlier `-jobname` workaround is gone). Source, build outputs, metadata, and prose now all carry the display title.
-- **Directory:** still `the-indexing-problem/` for now. **Planned:** after the GitHub release, move this directory to `../the-library` so the folder name matches the title too.
+- **Directory:** **`literature/the-library/`** (moved 2026-06-18 from `literature/drafts/the-indexing-problem/`, out of `drafts/` and alongside `worldlines`/`multitudes`/`on-intelligence`). The `.git` and the `origin` remote (`queelius/the-library`) travelled with it.
 - **Retired:** *Multitudes: The Indifference of Measure*, now the sibling Vol II at `~/github/literature/multitudes/`.
 
 Do **not** confuse this repo with `~/github/literature/multitudes/`. They are two
@@ -321,12 +321,20 @@ warning) until it exists. The EPUB passes `epubcheck` cleanly.
 - **`kdp/` scaffolded** (adapted from `../../worldlines/kdp/`): `metadata.yaml` (blurb, categories, keywords, CC-BY-NC-SA-4.0, checklist), `kindle.css`, `epub-filter.lua` (TikZ -> diagram descriptions with `\label` ids preserved so cross-ref links resolve; book-epigraph attribution left dashless per house style), `epub-postprocess.py` (TOC/Part labels/dedication + OCF mimetype-stored fix). EPUB **passes `epubcheck` cleanly** (pandoc 3.1.3).
 - README §Building and §0/§7 here updated for the new output names and the planned dir move.
 
-**Still pending (production, not editorial):**
-- **Cover image** at `kdp/the-library-cover-ebook.jpg` (1600x2560, 1.6:1). The single missing publishing asset; `make epub` warns and builds without it. Suite aesthetic per `../../worldlines/kdp/`; lore suggests the Borges Library / intertwined-braids motif.
-- **`CITATION.cff` + `.zenodo.json`** at repo root (for a DOI on GitHub release; CC-BY-NC-SA-4.0).
-- **Move this dir to `../the-library`** (after the GitHub release) so the folder name matches the title. (The `.tex` rename is already done.)
-- **Optional epigraph art** per the commented `\includegraphics` stubs (may stay unfilled per the no-decoration discipline).
+**Done (production, 2026-06-18):**
+- **Cover** generated and validated: `kdp/the-library-cover-ebook.jpg` (1600x2560, 1.6:1, JPEG/RGB, passes `kdp_validate_cover`). Library-of-Babel shelves to a vanishing point, cold indigo palette, a faint gold double-helix braid as the one warm element. Embedded in the EPUB; `epubcheck` clean.
+- **DOI metadata** at repo root: `.zenodo.json` and `CITATION.cff` (CC-BY-NC-SA-4.0, ORCID, v0.1.0, repo `queelius/the-library`).
+- **Git repo + GitHub**: initialized, full history committed (author Alexander Richard Towell), pushed to **https://github.com/queelius/the-library** (PUBLIC; `lore/`, `CLAUDE.md`, and the review report are included per the author's call). Build outputs are gitignored (release assets, not committed).
 
-> State as of 2026-06-18: full draft, Pass 1 (structural), Pass 2 (line-level), a full bookwright review, the Ch 8 split (14 to 15 chapters), the closing-doubt naming, all three BLOCKING items (B1, B2, B3), a cover-to-cover proofread, and all proofread follow-ups are done; every flagged item is resolved. **The manuscript is editorially complete.** The build produces `the-library.pdf` (120 pages) and a clean-validating `the-library.epub`. The KDP pipeline is scaffolded; what remains is production: the cover image, DOI metadata, the GitHub release, and the `../the-library` move.
+**Done (release + DOI + move, 2026-06-18):**
+- **GitHub release `v0.1.0`** cut at https://github.com/queelius/the-library/releases/tag/v0.1.0, with `the-library.pdf` and `the-library.epub` attached.
+- **DOI minted** by Zenodo: concept DOI **10.5281/zenodo.20747069** (all-versions), version DOI **10.5281/zenodo.20747070** (v0.1.0). README badge points at the concept DOI; `CITATION.cff` carries it (`doi:`).
+- **Directory moved** to `literature/the-library/` (out of `drafts/`), git/remote intact.
+
+**Still pending:**
+- **Optional epigraph art** per the commented `\includegraphics` stubs (may stay unfilled per the no-decoration discipline).
+- **Parent catalog refresh:** `literature/CLAUDE.md` and `BOOKS.md` still list this under `drafts/the-indexing-problem` as "Parked"; they should be updated to show it published at `the-library/` with its DOI. (Out of this repo; the user maintains those.)
+
+> State as of 2026-06-18: editorially complete (full draft, two editorial passes, a full review, the Ch 8 split, the closing-doubt naming, all BLOCKING items, a proofread). Build produces `the-library.pdf` (120 pages) and a clean-validating `the-library.epub` with the cover embedded. KDP pipeline complete; cover, DOI metadata, and the public GitHub repo are live. **Published: `v0.1.0` released, DOI 10.5281/zenodo.20747069 (concept) minted, directory moved to `literature/the-library/`.** Remaining is optional (epigraph art) or external (parent-catalog refresh).
 
 This CLAUDE.md is the authoritative statement of what the book *is*.
