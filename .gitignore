@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+chapters/*.aux
+
+# Editor
+*.swp
+*~
+.DS_Store
+
+# Build outputs (attached to GitHub releases, not committed to the repo)
+the-library.pdf
+the-library.epub
